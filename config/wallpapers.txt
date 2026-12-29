@@ -1,0 +1,5 @@
+# Bundled wallpapers (assets/wallpapers/)
+vela-aurora.png    - teal/violet aurora gradient, default
+vela-dusk.png      - warm dusk gradient
+vela-mint.png      - fresh mint/teal gradient
+vela-graphite.png  - dark graphite gradient for night use

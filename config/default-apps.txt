@@ -1,0 +1,10 @@
+# VelaOS default applications
+browser=firefox-esr
+files=thunar
+terminal=foot
+editor=mousepad
+video=mpv
+images=eog
+archive=file-roller
+software=gnome-software (Flatpak/Flathub enabled)
+settings=vela-settings (planned); interim: nwg-look + wdisplays + pavucontrol + nm-connection-editor + blueman

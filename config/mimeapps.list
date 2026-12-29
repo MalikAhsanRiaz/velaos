@@ -1,0 +1,10 @@
+[Default Applications]
+text/html=firefox-esr.desktop
+x-scheme-handler/http=firefox-esr.desktop
+x-scheme-handler/https=firefox-esr.desktop
+inode/directory=thunar.desktop
+text/plain=org.xfce.mousepad.desktop
+image/png=org.gnome.eog.desktop
+image/jpeg=org.gnome.eog.desktop
+video/mp4=mpv.desktop
+application/zip=org.gnome.FileRoller.desktop

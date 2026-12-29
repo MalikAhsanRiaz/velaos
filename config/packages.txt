@@ -1,0 +1,82 @@
+# VelaOS package list (Debian 13 trixie, amd64)
+# One package per line. # = comment. Grouped by job.
+
+# Base / firmware
+firmware-linux
+firmware-iwlwifi
+firmware-realtek
+intel-microcode
+amd64-microcode
+zram-tools
+
+# Wayland session
+labwc
+xwayland
+waybar
+fuzzel
+swaybg
+swaylock
+swayidle
+mako-notifier
+wlogout
+wlopm
+grim
+slurp
+wl-clipboard
+xdg-desktop-portal-wlr
+xdg-desktop-portal-gtk
+greetd
+gtkgreet
+polkitd
+lxpolkit
+
+# System services
+network-manager
+network-manager-gnome
+pipewire
+wireplumber
+pipewire-pulse
+bluez
+power-profiles-daemon
+upower
+udisks2
+gvfs
+accountsservice
+xdg-user-dirs
+xdg-utils
+dbus-user-session
+pipewire-audio
+rtkit
+
+# Everyday apps
+firefox-esr
+thunar
+foot
+mousepad
+mpv
+eog
+file-roller
+gnome-software
+flatpak
+pavucontrol
+nm-connection-editor
+nwg-look
+wdisplays
+blueman
+htop
+fastfetch
+
+# Gaming (optional group, installer checkbox)
+mesa-vulkan-drivers
+libgl1-mesa-dri
+gamemode
+mangohud
+steam-devices
+
+# Fonts / look
+fonts-inter
+fonts-noto
+fonts-noto-color-emoji
+papirus-icon-theme
+adwaita-icon-theme
+arc-theme
