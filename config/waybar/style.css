@@ -1,0 +1,15 @@
+/* VelaOS glassy dock */
+* { font-family: Inter, "Noto Sans", sans-serif; font-size: 13px; }
+window#waybar {
+  background: rgba(18, 22, 34, 0.55);
+  color: #eef2ff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+}
+#custom-launcher, #taskbar button, #clock, #battery, #network, #pulseaudio, #custom-power {
+  padding: 4px 10px;
+  margin: 6px 3px;
+  border-radius: 12px;
+}
+#taskbar button:hover, #custom-launcher:hover { background: rgba(255,255,255,0.16); }
+#taskbar button.active { background: rgba(120, 200, 255, 0.28); }

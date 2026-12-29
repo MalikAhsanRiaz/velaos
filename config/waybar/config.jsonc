@@ -1,0 +1,27 @@
+{
+  // VelaOS dock/panel (Waybar). Bottom-centre glassy dock style.
+  "layer": "top",
+  "position": "bottom",
+  "height": 52,
+  "margin-bottom": 10,
+  "margin-left": 12,
+  "margin-right": 12,
+  "modules-left": ["custom/launcher", "wlr/taskbar"],
+  "modules-center": [],
+  "modules-right": ["tray", "pulseaudio", "network", "battery", "clock", "custom/power"],
+  "custom/launcher": {
+    "format": "  Apps",
+    "on-click": "fuzzel",
+    "tooltip": false
+  },
+  "wlr/taskbar": {
+    "icon-size": 28,
+    "on-click": "activate",
+    "on-click-middle": "close"
+  },
+  "clock": { "format": "{:%a %d %b  %H:%M}", "tooltip": false },
+  "battery": { "format": "{icon} {capacity}%", "format-icons": ["bat", "bat", "bat", "bat", "bat"] },
+  "network": { "format-wifi": " {signalStrength}%", "format-ethernet": " wired", "format-disconnected": " offline" },
+  "pulseaudio": { "format": "{icon} {volume}%", "on-click": "pavucontrol" },
+  "custom/power": { "format": "Power", "on-click": "wlogout", "tooltip": false }
+}
