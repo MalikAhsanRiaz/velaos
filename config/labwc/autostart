@@ -1,0 +1,10 @@
+#!/bin/sh
+# VelaOS session autostart
+dbus-update-activation-environment --systemd DISPLAY WAYLAND_DISPLAY XDG_CURRENT_DESKTOP 2>/dev/null || true
+xdg-user-dirs-update 2>/dev/null || true
+swaybg -i /usr/share/backgrounds/velaos/vela-aurora.png -m fill &
+waybar &
+mako &
+nm-applet --indicator &
+lxpolkit &
+swayidle -w timeout 600 'swaylock -f' timeout 900 'wlopm --off *' resume 'wlopm --on *' before-sleep 'swaylock -f' &
